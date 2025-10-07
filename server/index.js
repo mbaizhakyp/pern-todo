@@ -2,10 +2,8 @@ const express = require("express");
 const app = express();
 const cors = require("cors");
 const pool = require("./db");
-const morgan = require("morgan");
 
 //middleware
-app.use(morgan("dev"));
 app.use(cors());
 app.use(express.json());
 
